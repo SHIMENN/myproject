@@ -7,7 +7,6 @@ import { EquipmentService } from './equipment/equipment.service';
 import { LogsModule } from './logss/logs.module';
 import { LogsController } from './logss/logs.controller';
 import { EquipmentModule } from './equipment/equipment.module';
-import { EquipmentService } from './equipment/equipment.service';
 
 @Module({
   imports: [UsersModule, EquipmentModule, LogsModule],
