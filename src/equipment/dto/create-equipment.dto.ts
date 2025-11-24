@@ -1,6 +1,11 @@
-import {IsNotEmpty, IsString,Length,IsInt,Min} from "class-validator";
+import {IsPositive,IsNotEmpty, IsString,Length,IsInt,Min} from "class-validator";
 
 export class CreateEquipmentDto {
+
+    @IsInt()
+    @IsPositive()
+    id: number;
+    
     @IsString()
     @IsNotEmpty()
     @Length(2, 50)
@@ -14,8 +19,7 @@ export class CreateEquipmentDto {
 
     @IsString()
     @IsNotEmpty()
-    @IsInt()
-    @Min(0)
+    @IsPositive()
     amount: string;
 
 }
